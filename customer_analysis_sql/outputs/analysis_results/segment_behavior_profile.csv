@@ -1,0 +1,9 @@
+customer_segment,total_customers,avg_recency_days,avg_orders,avg_customer_spending,total_revenue
+Champions,1004,13.36,10.71,5823.47,5846763.12
+Loyal Customers,442,40.87,5.41,2108.9,932133.76
+Big Spenders,113,128.25,5.0,4882.89,551766.87
+At Risk,557,151.61,3.03,857.08,477394.99
+Potential Loyalists,464,16.73,2.03,972.7,451330.7
+Others,1036,74.19,1.36,404.18,418732.31
+Lost Customers,682,276.15,1.09,296.04,201897.6
+Recent Customers,40,7.88,1.0,179.74,7189.54
