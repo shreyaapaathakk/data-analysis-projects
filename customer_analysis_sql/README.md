@@ -191,7 +191,7 @@ Customer activity fluctuated across subsequent months, indicating that some cust
 ## Project Structure
 
 ```text
-customer-analysis-sql/
+customer_analysis_sql/
 │
 ├── data/
 │   └── Online Retail.xlsx
