@@ -47,6 +47,10 @@ Created an interactive dashboard featuring:
 
 The slicers are connected to the PivotTables, allowing users to explore customer purchasing behavior across different regions and age groups.
 
+## Dashboard Preview
+
+![Bike Sales Dashboard](outputs/Bike_Sales_Dashboard.png)
+
 ## Key Findings
 
 - Overall bike purchase rate: **48.25%**
@@ -74,7 +78,8 @@ excel_bike_sales_analysis/
 │   └── Bike_Sales_Dataset.xlsx
 │
 ├── outputs/
-│   └── Bike_Sales_Analysis.xlsx
+│   ├── Bike_Sales_Analysis.xlsx
+│   └── Bike_Sales_Dashboard.png
 │
 └── README.md
 ```
