@@ -1,7 +1,7 @@
 # Business Sales Analysis Dashboard – Power BI
 
 ## Project Overview
-This project analyzes business sales performance using Microsoft Power BI. The dashboard provides an interactive view of sales, profitability, product performance, customer segments, and monthly sales trends.
+This project analyzes business sales performance using Microsoft Power BI. The dashboard provides an interactive view of sales, profitability, product performance, business segments, and monthly sales trends.
 
 ## Project Objectives
 - Analyze overall sales and profit performance.
